@@ -1,0 +1,12 @@
+
+{
+  "if": {
+    "not": {
+      "field": "tags['Environment']",
+      "equals": "Infra"
+    }
+  },
+  "then": {
+    "effect": "Audit"
+  }
+}

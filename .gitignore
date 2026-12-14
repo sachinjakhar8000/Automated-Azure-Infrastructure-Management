@@ -1,0 +1,31 @@
+
+# Secrets and credentials
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.cer
+credentials.json
+secrets.json
+
+# Azure local configuration
+.azure/
+.azureProfile.json
+
+# PowerShell history
+ConsoleHost_history.txt
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Operating system files
+Thumbs.db
+.DS_Store
+
+# Editor files
+.vscode/
+.idea/
